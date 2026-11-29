@@ -29,13 +29,19 @@ Run these from the repository root:
 ## Screenshots
 
 ### P1
-![P1 output](set1/p1/screenshots/p1-output1.png)
+![P1 output 1](set1/p1/screenshots/p1-output1.png)
+![P1 output 2](set1/p1/screenshots/p1-output2.png)
 
 ### P2
-![P2 output](set1/p2/screenshots/p2-output1.png)
+![P2 output](set1/p2/screenshots/p2-output.png)
 
 ### P3
-![P3 output](set1/p3/screenshots/p3-output1.png)
+![P3 add and duplicate](set1/p3/screenshots/p3-addname-dupicateerror.png)
+![P3 search](set1/p3/screenshots/p3-serach.png)
+![P3 remove](set1/p3/screenshots/p3-remove.png)
+![P3 display](set1/p3/screenshots/p3-display.png)
+![P3 invalid menu](set1/p3/screenshots/p3-invalid-menu.png)
 
 ### P4
-![P4 output](set1/p4/screenshots/p4-output1.png)
+![P4 output 1](set1/p4/screenshots/p4-output1.png)
+![P4 output 2](set1/p4/screenshots/p4-output2.png)
