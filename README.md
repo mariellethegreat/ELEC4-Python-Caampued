@@ -15,6 +15,15 @@
 | P3 | Student record manager using sets and lists | [set1/p3](set1/p3) |
 | P4 | Safe menu program using try, except, else, finally | [set1/p4](set1/p4) |
 
+### Set 2
+
+| Activity | Description | Folder |
+|---|---|---|
+| P5 | Student information file system using a text file (read, write, search, update) | [set2/p5](set2/p5) |
+| P6 | Recursion toolkit: factorial, Fibonacci, sum, and recursive search | [set2/p6](set2/p6) |
+| P7 | Student management system using classes and a private attribute | [set2/p7](set2/p7) |
+| P8 | Inheritance and polymorphism with Person, Student, and Teacher | [set2/p8](set2/p8) |
+
 ## How to run
 
 Run these from the repository root:
@@ -25,6 +34,10 @@ Run these from the repository root:
 | P2 | `python set1/p2/p2_main.py` |
 | P3 | `python set1/p3/p3_record_manager.py` |
 | P4 | `python set1/p4/p4_exceptions.py` (for the file option, type `set1/p4/sample.txt`) |
+| P5 | `python set2/p5/p5_file_system.py` (records are saved in `students.txt`) |
+| P6 | `python set2/p6/p6_recursion.py` |
+| P7 | `python set2/p7/p7_classes.py` |
+| P8 | `python set2/p8/p8_inheritance.py` |
 
 ## Screenshots
 
@@ -45,3 +58,18 @@ Run these from the repository root:
 ### P4
 ![P4 output 1](set1/p4/screenshots/p4-output1.png)
 ![P4 output 2](set1/p4/screenshots/p4-output2.png)
+
+### P5
+![P5 output 1](set2/p5/screenshots/p5-output1.png)
+![P5 output 2](set2/p5/screenshots/p5-output2.png)
+![P5 output 3](set2/p5/screenshots/p5-output-3.png)
+
+### P6
+![P6 output 1](set2/p6/screenshots/p6-output1.png)
+![P6 output 2](set2/p6/screenshots/p6-output2.png)
+
+### P7
+![P7 output](set2/p7/screenshots/p7-output.png)
+
+### P8
+![P8 output](set2/p8/screenshots/p8-output.png)

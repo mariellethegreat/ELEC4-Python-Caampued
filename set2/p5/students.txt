@@ -1,0 +1,6 @@
+23-LN-4887|Marielle Caampued|IV-BSIT-A|90.0
+23-LNT-1234|Juan Cruz|IV-BSIT-B|91.0
+23-LN-1235|Tony Start|III-BSIT-A|100.0
+23-LN-8512|Nicko Trask|IV-BSIT-A|90.0
+22-LNT-1230|Luke Cage|IV-BSTM-B|80.0
+23-LN-1237|Pepper Potts|IV-BSSA-C|78.0
